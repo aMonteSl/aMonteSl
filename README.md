@@ -117,7 +117,7 @@
   <a href="https://github.com/Code-XR-Project/Code-XR/releases/latest">
     <img src="https://img.shields.io/github/v/release/Code-XR-Project/Code-XR?style=for-the-badge&label=release&color=DCA293&labelColor=040304" alt="Latest Code-XR release" />
   </a>
-  <a href="https://github.com/Code-XR-Project/Code-XR/stargazers">
+  <a href="https://github.com/Code-XR-Project/Code-XR">
     <img src="https://img.shields.io/github/stars/Code-XR-Project/Code-XR?style=for-the-badge&color=DCA293&labelColor=040304&logo=github&logoColor=DCA293" alt="Code-XR GitHub stars" />
   </a>
   <a href="https://github.com/Code-XR-Project/Code-XR/commits">
