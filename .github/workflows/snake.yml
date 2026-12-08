@@ -7,7 +7,9 @@ on:
   push:
     branches:
       - main
-      - create_readme
+    paths:
+      - ".github/workflows/snake.yml"
+      - "scripts/frame-snake.mjs"
 
 permissions:
   contents: write
@@ -22,18 +24,30 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate Snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: aMonteSl
           outputs: |
-            dist/github-snake.svg?color_snake=#DCA293&color_dots=#040304,#1a1a1a,#8c6a5e,#d2b6a1,#efd2bc
-            dist/github-snake-dark.svg?color_snake=#DCA293&color_dots=#040304,#0a0a0a,#6f544a,#c8956b,#EFD2BC
+            dist/github-snake.svg?color_snake=#8C6A5E&color_dots=#F1E4DA,#EFD2BC,#DCA293,#C8956B,#8C6A5E
+            dist/github-snake-dark.svg?color_snake=#DCA293&color_dots=#1A1513,#3A2C27,#6F544A,#A97E62,#EFD2BC
+
+      # snk draws the snake right up to the image border (it leaves the grid by a row
+      # above and a column to the right), so frame both SVGs in a padded card.
+      - name: Frame Snake SVGs
+        run: |
+          mkdir -p framed
+          cp dist/*.svg framed/
+          node scripts/frame-snake.mjs framed/github-snake.svg "#FFF8F3" "#EFD2BC"
+          node scripts/frame-snake.mjs framed/github-snake-dark.svg "#0A0807" "#2A2220"
 
       - name: Push Snake to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: framed
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
