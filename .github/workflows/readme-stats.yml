@@ -1,0 +1,50 @@
+name: Update README Stats
+
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/update-readme-stats.mjs"
+      - ".github/workflows/readme-stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Refresh Code-XR numbers
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch Marketplace and GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update-readme-stats.mjs
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- README.md assets/code-xr-card.svg; then
+            echo "Numbers unchanged, nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/code-xr-card.svg
+          git commit -m "chore: refresh Code-XR stats"
+          git push

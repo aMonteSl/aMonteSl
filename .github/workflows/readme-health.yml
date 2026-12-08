@@ -45,6 +45,7 @@ jobs:
             --exclude "https://visitor-badge.laobi.icu/.*"
             --exclude "https://capsule-render.vercel.app/.*"
             --exclude "https://readme-typing-svg.demolab.com/.*"
+            --exclude "https://streak-stats.demolab.com/.*"
             --exclude "https://raw.githubusercontent.com/aMonteSl/aMonteSl/output/.*"
             --exclude "https://www.linkedin.com/.*"
             README.md
