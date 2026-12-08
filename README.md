@@ -1,11 +1,11 @@
 <!-- HEADER BANNER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:040304,100:DCA293&height=180&section=header&text=Adrián%20Montes%20Linares&fontSize=38&fontColor=EFD2BC&animation=fadeIn" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:040304,100:DCA293&height=200&section=header&text=Adrián%20Montes%20Linares&fontSize=40&fontColor=EFD2BC&fontAlignY=36&desc=Telematics%20Engineer%20·%20Software%20Analytics%20·%20XR&descSize=16&descAlignY=56&descColor=EFD2BC&animation=twinkling" alt="header" />
 
 <!-- TYPING INTRO -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Telematics+Engineer+%26+Software+Developer;Specialist+Technician+%40+URJC+Research;Master's+Student+%40+UPM+(ML+%26+Big+Data);Creator+of+Code-XR+v1.2.1;IEEE+VISSOFT+2025+Distinguished+Artifact+Award;Software+Visualization+%26+XR;Based+in+Madrid,+Spain&center=true&vCenter=true&width=980&height=50&size=22&font=Fira+Code&duration=2800&pause=900&color=DCA293" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Telematics+Engineer+%26+Software+Developer;Specialist+Technician+%40+URJC+Research;Master's+Student+%40+UPM+(ML+%26+Big+Data);Creator+of+Code-XR+v1.2.1;IEEE+VISSOFT+2025+Distinguished+Artifact+Award;Software+Visualization+%26+XR;Based+in+Madrid,+Spain&center=true&vCenter=true&width=980&height=50&size=22&font=Fira+Code&duration=2600&pause=1000&color=DCA293&repeat=true" alt="Typing SVG" />
 </div>
 
 <h2 align="center">Hi there, I'm <strong>Adrián (aMonteSl)</strong></h2>
@@ -46,7 +46,7 @@
   </a>
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## About Me
 
@@ -89,7 +89,7 @@
 * Published in <strong>IEEE Xplore</strong> after being accepted at <strong>IEEE VISSOFT 2025</strong>, with DOI <strong>10.1109/VISSOFT67405.2025.00034</strong>.
 * Recipient of the <strong>Distinguished Artifact Award</strong> at VISSOFT 2025.
 * Released <strong>Code-XR v1.2.1</strong> (Nov 2026): Code-XR's own metrics engine (replacing Lizard), cognitive complexity, Halstead metrics and maintainability index, 28 supported languages and a package half the size.
-* <strong>Code-XR v1.2.0 "Threads, Timelines & Global Networks"</strong> (Jul 2026) brought four analyses to one scene: code city, navigable 3D dependency graph, side-by-side comparison of two Git revisions and <em>Project Evolution</em> (the Git history as a film), plus shared rooms across networks. <strong>~1,200 total downloads</strong> and a 5.0★ Marketplace rating.
+* <strong>Code-XR v1.2.0 "Threads, Timelines & Global Networks"</strong> (Jul 2026) brought four analyses to one scene: code city, navigable 3D dependency graph, side-by-side comparison of two Git revisions and <em>Project Evolution</em> (the Git history as a film), plus shared rooms across networks. <strong><!--cx:total-->1,245<!--/cx:total--> total downloads</strong> and a <!--cx:rating-->5.0★<!--/cx:rating--> Marketplace rating (updated automatically).
 * Master's thesis proposal: <strong>machine learning on Code-XR's repository data</strong> for change prediction, architectural evolution and anomaly detection, with results shown in the XR scene.
 * Working as a <strong>Specialist Technician</strong> in a URJC research project on dependencies in complex collections of software modules.
 * Experience in <strong>Cloud & Systems N2</strong> at <strong>SATEC</strong> (Mar–Sep 2026), supporting monitored systems and infrastructure operations.
@@ -97,7 +97,37 @@
 * Certified <strong>English C1</strong> (Oxford Test of English Advanced, Sep 2026).
 * Received <strong>Academic High Distinctions</strong> in projects related to Android/Kotlin development, C++ object-oriented design and telematic systems.
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+## Code-XR, Live
+
+<div align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=aMonteSl.code-xr">
+    <img src="assets/code-xr-card.svg" width="100%" alt="Code-XR live stats: version, installs, downloads, rating and GitHub stars" />
+  </a>
+</div>
+
+<p align="center">
+  Latest release <strong><!--cx:version-->v1.2.1<!--/cx:version--></strong> (<!--cx:updated-->Nov 27, 2026<!--/cx:updated-->) ·
+  <!--cx:installs-->347<!--/cx:installs--> active installs ·
+  <!--cx:stars-->6<!--/cx:stars--> GitHub stars
+</p>
+
+<div align="center">
+  <a href="https://github.com/Code-XR-Project/Code-XR/releases/latest">
+    <img src="https://img.shields.io/github/v/release/Code-XR-Project/Code-XR?style=for-the-badge&label=release&color=DCA293&labelColor=040304" alt="Latest Code-XR release" />
+  </a>
+  <a href="https://github.com/Code-XR-Project/Code-XR/stargazers">
+    <img src="https://img.shields.io/github/stars/Code-XR-Project/Code-XR?style=for-the-badge&color=DCA293&labelColor=040304&logo=github&logoColor=DCA293" alt="Code-XR GitHub stars" />
+  </a>
+  <a href="https://github.com/Code-XR-Project/Code-XR/commits">
+    <img src="https://img.shields.io/github/last-commit/Code-XR-Project/Code-XR?style=for-the-badge&label=last%20commit&color=DCA293&labelColor=040304" alt="Code-XR last commit" />
+  </a>
+</div>
+
+<sub>The card and the numbers above are refreshed every day by a GitHub Action that reads the VS Code Marketplace and GitHub APIs (<code>.github/workflows/readme-stats.yml</code>).</sub>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## GitHub Metrics & Stats
 
@@ -114,7 +144,14 @@
   />
 </div>
 
----
+<div align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=aMonteSl&background=040304&border=1a1a1a&ring=DCA293&fire=DCA293&currStreakNum=EFD2BC&sideNums=EFD2BC&currStreakLabel=DCA293&sideLabels=C8956B&dates=8C6A5E&stroke=1a1a1a&hide_border=false"
+    alt="GitHub streak"
+  />
+</div>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## Pinned Repositories
 
@@ -163,7 +200,7 @@
   </a>
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## Professional Experience
 
@@ -174,7 +211,7 @@
 | <strong>Junior Full-Stack Developer Intern</strong> | <strong>VBGroup</strong>          | Nov 2025 - Jan 2026 | End-to-end development of OBT, an internal Online Booking Tool, with TypeScript, Node.js, Express.js, Nest.js, Azure Cosmos DB, Azure Blob Storage, React, Vite, Tailwind, transactional emails, Git and Agile/Scrum workflows. |
 | <strong>Technology Collaborator</strong>            | <strong>Adyra Ingeniería</strong> | Family business     | Automation of internal processes through scripts and digital tools, improving execution time and reducing manual errors.                                                                                       |
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## Research, Publications & Verified Resources
 
@@ -190,7 +227,7 @@
 | <strong>Google Scholar</strong>                | Author profile with publications and citations.                                          | [Scholar](https://scholar.google.com/citations?user=_usWbwIAAAAJ)                                                     |
 | <strong>Zenodo Artifact</strong>               | Replication package / research artifact associated with Code-XR.                        | [Zenodo DOI](https://doi.org/10.5281/zenodo.15367992)                                                                 |
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## Tech Stack
 
@@ -325,7 +362,7 @@
 </div>
 </details>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## Currently Learning & Focus Areas
 
@@ -342,13 +379,13 @@ Systems and cloud give me operational depth; full-stack development gives me pro
 <img src="https://img.shields.io/badge/Developer%20Tooling-040304?style=for-the-badge&logoColor=DCA293" alt="Developer Tooling" />
 <img src="https://img.shields.io/badge/Continuous%20Learning-040304?style=for-the-badge&logoColor=DCA293" alt="Continuous Learning" />
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## Featured Projects
 
 | Project                                    | Description                                                                                                                                                                                                                                                                 | Main Technologies                                                                                         | Links                                                                                                                                                                                                                                                                                                                                                                    |
 | ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| <strong>Code-XR</strong>                   | Open-source VS Code extension that turns a codebase into a 3D city you can walk through in the browser (or in VR), updating live as you edit. Four analyses (code city, navigable dependency graph, side-by-side comparison of two Git revisions and <em>Project Evolution</em>, the Git history as a film) and rooms shareable outside your network. v1.2.1 adds its own metrics engine with cognitive complexity, Halstead metrics and maintainability index across 28 languages. ~1,200 downloads. | TypeScript, Python, VS Code API, WebXR, A-Frame, BabiaXR, React, Vite, Tailwind                           | [Repo](https://github.com/Code-XR-Project/Code-XR) · [Docs](https://code-xr.adrianmonteslinares.com/) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=aMonteSl.code-xr) · [DOI](https://doi.org/10.1109/VISSOFT67405.2025.00034) · [Zenodo](https://doi.org/10.5281/zenodo.15367992) · [Award](https://conf.researchr.org/info/icsme-2025/icsme-2025-awards) |
+| <strong>Code-XR</strong>                   | Open-source VS Code extension that turns a codebase into a 3D city you can walk through in the browser (or in VR), updating live as you edit. Four analyses (code city, navigable dependency graph, side-by-side comparison of two Git revisions and <em>Project Evolution</em>, the Git history as a film) and rooms shareable outside your network. v1.2.1 adds its own metrics engine with cognitive complexity, Halstead metrics and maintainability index across 28 languages. <!--cx:total-->1,245<!--/cx:total--> downloads. | TypeScript, Python, VS Code API, WebXR, A-Frame, BabiaXR, React, Vite, Tailwind                           | [Repo](https://github.com/Code-XR-Project/Code-XR) · [Docs](https://code-xr.adrianmonteslinares.com/) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=aMonteSl.code-xr) · [DOI](https://doi.org/10.1109/VISSOFT67405.2025.00034) · [Zenodo](https://doi.org/10.5281/zenodo.15367992) · [Award](https://conf.researchr.org/info/icsme-2025/icsme-2025-awards) |
 | <strong>OBT — Online Booking Tool</strong> | Internal SaaS platform developed end-to-end during my VBGroup internship to manage travel booking requests for client companies: request intake, agent-managed cost estimates, approval flows, reservations, automated email notifications and role-based access across five user tiers.                                                                      | TypeScript, Node.js, Express.js, Nest.js, React, Azure Cosmos DB, Azure Blob Storage, Vite, Tailwind, JWT | [Portfolio](https://adrianmonteslinares.com/#projects)                                                                                                                                                                                                                                                                                                                   |
 | <strong>GreenHouse</strong>                | Object-oriented C++ greenhouse management system with sensors, cameras, users, roles, hardware abstraction, persistence, UML diagrams and Doxygen documentation. Received an Academic High Distinction.                                                                     | C++, OOP, Doxygen, UMLET, UML, Makefile, File Persistence                                                 | [Repo](https://github.com/aMonteSl/GreenHouse)                                                                                                                                                                                                                                                                                                                           |
 | <strong>StepByStep</strong>                | Android/Kotlin walking-route app that records routes in real time, imports GPX files, persists route data and calculates distance, time, elevation and profile statistics. Received an Academic High Distinction.                                                           | Kotlin, Android, Room, Google Maps, Fused Location Provider, Foreground Service, GPX, MPAndroidChart, MVVM                                    | [Repo](https://github.com/aMonteSl/StepByStep)                                                                                                                                                                                                                                                                                                                           |
@@ -356,7 +393,7 @@ Systems and cloud give me operational depth; full-stack development gives me pro
 | <strong>License Plate Detector</strong>    | Computer vision project for license plate detection using OpenCV and OCR tools.                                                                                                                                                                                             | Python, OpenCV, Tesseract OCR                                                                             | [Repo](https://github.com/aMonteSl/License_plate_detector)                                                                                                                                                                                                                                                                                                               |
 | <strong>Personal Portfolio</strong>        | Modern personal portfolio website built with Next.js, Tailwind CSS, animations, multilingual support and GitHub Pages deployment.                                                                                                                                           | Next.js, TypeScript, Tailwind CSS, Framer Motion, Three.js, GitHub Pages                                  | [Website](https://adrianmonteslinares.com/) · [Repo](https://github.com/aMonteSl/aMonteSl.github.io)                                                                                                                                                                                                                                                                     |
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## Academic Path & Achievements
 
@@ -377,7 +414,7 @@ Systems and cloud give me operational depth; full-stack development gives me pro
 | 2024 | Participated in a 3-day URJC hackathon focused on circular economy and university token-based collaboration.                                   |
 | 2023 | Completed <strong>C Programming For Beginners - Master the C Language</strong> through Udemy.                                                  |
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## Languages
 
@@ -388,7 +425,7 @@ Systems and cloud give me operational depth; full-stack development gives me pro
   </a>
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## Professional References
 
@@ -401,7 +438,7 @@ Verified recommendation letters, summarized on my [portfolio](https://adrianmont
 | <strong>VBGroup</strong> · Development Lead | Full-Stack internship (Jan 2026) | Backend ownership, Azure, progressive autonomy, professional attitude |
 | <strong>VBGroup</strong> · Development department | Formal company reference (Jan 2026) | Excellent commitment, institutional endorsement |
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## Portfolio, CV & Research Links
 
@@ -438,7 +475,7 @@ Verified recommendation letters, summarized on my [portfolio](https://adrianmont
   </a>
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## Contribution Graph Snake
 
@@ -450,7 +487,7 @@ Verified recommendation letters, summarized on my [portfolio](https://adrianmont
   </picture>
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## Contact & Links
 
@@ -504,7 +541,7 @@ Verified recommendation letters, summarized on my [portfolio](https://adrianmont
   <code>adrian.adyra@gmail.com</code>
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 <div align="center">
   <i>"Building practical tools, immersive software visualizations and robust systems while continuously learning and evolving as an engineer."</i>
