@@ -125,23 +125,15 @@
   </a>
 </div>
 
-<sub>The card and the numbers above are refreshed every day by a GitHub Action that reads the VS Code Marketplace and GitHub APIs (<code>.github/workflows/readme-stats.yml</code>).</sub>
+<sub>The card and the numbers above, like the stats, languages and repository cards below, are refreshed every day by a GitHub Action that reads the VS Code Marketplace and GitHub APIs (<code>.github/workflows/readme-stats.yml</code>).</sub>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## GitHub Metrics & Stats
 
 <div align="center">
-  <img
-    height="170"
-    src="https://github-readme-stats-sigma-five.vercel.app/api?username=aMonteSl&show_icons=true&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300"
-    alt="GitHub stats"
-  />
-  <img
-    height="170"
-    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=aMonteSl&layout=compact&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300"
-    alt="Top languages"
-  />
+  <img src="assets/github-stats.svg" width="49%" alt="GitHub stats" />
+  <img src="assets/top-langs.svg" width="49%" alt="Most used languages" />
 </div>
 
 <div align="center">
@@ -156,48 +148,18 @@
 ## Pinned Repositories
 
 <div align="center">
-  <a href="https://github.com/Code-XR-Project/Code-XR">
-    <img
-      src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Code-XR-Project&repo=Code-XR&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300&v=20261208"
-      alt="Code-XR"
-    />
-  </a>
-  <a href="https://github.com/aMonteSl/StepByStep">
-    <img
-      src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=aMonteSl&repo=StepByStep&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300&v=20261208"
-      alt="StepByStep"
-    />
-  </a>
+  <a href="https://github.com/Code-XR-Project/Code-XR"><img src="assets/pin-code-xr.svg" width="49%" alt="Code-XR" /></a>
+  <a href="https://github.com/aMonteSl/StepByStep"><img src="assets/pin-stepbystep.svg" width="49%" alt="StepByStep" /></a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/aMonteSl/GreenHouse">
-    <img
-      src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=aMonteSl&repo=GreenHouse&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300&v=20261208"
-      alt="GreenHouse"
-    />
-  </a>
-  <a href="https://github.com/aMonteSl/Shell">
-    <img
-      src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=aMonteSl&repo=Shell&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300&v=20261208"
-      alt="Shell"
-    />
-  </a>
+  <a href="https://github.com/aMonteSl/GreenHouse"><img src="assets/pin-greenhouse.svg" width="49%" alt="GreenHouse" /></a>
+  <a href="https://github.com/aMonteSl/Shell"><img src="assets/pin-shell.svg" width="49%" alt="Shell" /></a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/aMonteSl/License_plate_detector">
-    <img
-      src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=aMonteSl&repo=License_plate_detector&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300&v=20261208"
-      alt="License Plate Detector"
-    />
-  </a>
-  <a href="https://github.com/aMonteSl/aMonteSl.github.io">
-    <img
-      src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=aMonteSl&repo=aMonteSl.github.io&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300&v=20261208"
-      alt="Personal Portfolio"
-    />
-  </a>
+  <a href="https://github.com/aMonteSl/License_plate_detector"><img src="assets/pin-license-plate-detector.svg" width="49%" alt="License Plate Detector" /></a>
+  <a href="https://github.com/aMonteSl/aMonteSl.github.io"><img src="assets/pin-amontesl-github-io.svg" width="49%" alt="Personal Portfolio" /></a>
 </div>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
