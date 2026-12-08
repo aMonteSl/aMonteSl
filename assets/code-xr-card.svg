@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230" role="img" aria-labelledby="t d">
   <title id="t">Code-XR live stats</title>
-  <desc id="d">Code-XR v1.2.1: 347 installs, 1,245 downloads, rating 5, 6 GitHub stars. Updated 2026-12-08.</desc>
+  <desc id="d">Code-XR v1.2.1: 347 installs, 1,244 downloads, rating 5, 6 GitHub stars. Updated 2026-12-08.</desc>
   <style>
     .title { font: 700 30px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #EFD2BC; }
     .sub { font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #C8956B; }
@@ -48,7 +48,7 @@
       <text class="label" x="0" y="22">INSTALLS</text>
     </g></g>
     <g transform="translate(154,150)"><g class="stat" style="animation-delay:0.45s">
-      <text class="value" x="0" y="0">1,245</text>
+      <text class="value" x="0" y="0">1,244</text>
       <text class="label" x="0" y="22">DOWNLOADS</text>
     </g></g>
     <g transform="translate(276,150)"><g class="stat" style="animation-delay:0.60s">

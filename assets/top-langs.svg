@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="230" viewBox="0 0 460 230" role="img" aria-label="Most used languages">
+  <style>
+    .t { font: 700 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #EFD2BC; }
+    .l { font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #C8956B; }
+    .v { font: 700 14px 'Fira Code', 'SFMono-Regular', Consolas, monospace; fill: #DCA293; }
+    .s { font: 400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #A97E62; }
+    .row { opacity: 0; animation: in .6s ease-out forwards; }
+    @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+    .bar { transform-origin: 26px 0; transform: scaleX(0); animation: grow 1.2s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes grow { to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { .row, .bar { animation: none; opacity: 1; transform: none; } }
+  </style>
+  <rect x="0.5" y="0.5" width="459" height="229" rx="12" fill="#0A0807" stroke="#2A2220"/>
+  <text class="t" x="26" y="36">Most used languages</text>
+  <clipPath id="bc"><rect x="26" y="52" width="408" height="10" rx="5"/></clipPath>
+  <rect x="26" y="52" width="408" height="10" rx="5" fill="#1A1513"/>
+  <g clip-path="url(#bc)"><g class="bar"><rect x="26.0" y="52" width="305.6" height="10" fill="#DCA293"/><rect x="331.6" y="52" width="36.1" height="10" fill="#EFD2BC"/><rect x="367.6" y="52" width="21.7" height="10" fill="#C8956B"/><rect x="389.3" y="52" width="13.6" height="10" fill="#8C6A5E"/><rect x="402.9" y="52" width="12.6" height="10" fill="#A97E62"/><rect x="415.4" y="52" width="7.7" height="10" fill="#E8B89A"/><rect x="423.2" y="52" width="3.7" height="10" fill="#6F544A"/><rect x="426.9" y="52" width="2.2" height="10" fill="#D2B6A1"/></g></g>
+  <g class="row" style="animation-delay:0.30s"><circle cx="31" cy="94" r="5" fill="#DCA293"/><text class="l" x="44" y="98">Python</text><text class="v" x="222" y="98" text-anchor="end">74.9%</text></g>
+  <g class="row" style="animation-delay:0.37s"><circle cx="245" cy="94" r="5" fill="#EFD2BC"/><text class="l" x="258" y="98">TypeScript</text><text class="v" x="436" y="98" text-anchor="end">8.8%</text></g>
+  <g class="row" style="animation-delay:0.44s"><circle cx="31" cy="124" r="5" fill="#C8956B"/><text class="l" x="44" y="128">C++</text><text class="v" x="222" y="128" text-anchor="end">5.3%</text></g>
+  <g class="row" style="animation-delay:0.51s"><circle cx="245" cy="124" r="5" fill="#8C6A5E"/><text class="l" x="258" y="128">Java</text><text class="v" x="436" y="128" text-anchor="end">3.3%</text></g>
+  <g class="row" style="animation-delay:0.58s"><circle cx="31" cy="154" r="5" fill="#A97E62"/><text class="l" x="44" y="158">Kotlin</text><text class="v" x="222" y="158" text-anchor="end">3.1%</text></g>
+  <g class="row" style="animation-delay:0.65s"><circle cx="245" cy="154" r="5" fill="#E8B89A"/><text class="l" x="258" y="158">JavaScript</text><text class="v" x="436" y="158" text-anchor="end">1.9%</text></g>
+  <g class="row" style="animation-delay:0.72s"><circle cx="31" cy="184" r="5" fill="#6F544A"/><text class="l" x="44" y="188">C</text><text class="v" x="222" y="188" text-anchor="end">0.9%</text></g>
+  <g class="row" style="animation-delay:0.79s"><circle cx="245" cy="184" r="5" fill="#D2B6A1"/><text class="l" x="258" y="188">PowerShell</text><text class="v" x="436" y="188" text-anchor="end">0.5%</text></g>
+</svg>

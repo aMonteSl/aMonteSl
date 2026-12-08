@@ -89,7 +89,7 @@
 * Published in <strong>IEEE Xplore</strong> after being accepted at <strong>IEEE VISSOFT 2025</strong>, with DOI <strong>10.1109/VISSOFT67405.2025.00034</strong>.
 * Recipient of the <strong>Distinguished Artifact Award</strong> at VISSOFT 2025.
 * Released <strong>Code-XR v1.2.1</strong> (Nov 2026): Code-XR's own metrics engine (replacing Lizard), cognitive complexity, Halstead metrics and maintainability index, 28 supported languages and a package half the size.
-* <strong>Code-XR v1.2.0 "Threads, Timelines & Global Networks"</strong> (Jul 2026) brought four analyses to one scene: code city, navigable 3D dependency graph, side-by-side comparison of two Git revisions and <em>Project Evolution</em> (the Git history as a film), plus shared rooms across networks. <strong><!--cx:total-->1,245<!--/cx:total--> total downloads</strong> and a <!--cx:rating-->5.0★<!--/cx:rating--> Marketplace rating (updated automatically).
+* <strong>Code-XR v1.2.0 "Threads, Timelines & Global Networks"</strong> (Jul 2026) brought four analyses to one scene: code city, navigable 3D dependency graph, side-by-side comparison of two Git revisions and <em>Project Evolution</em> (the Git history as a film), plus shared rooms across networks. <strong><!--cx:total-->1,244<!--/cx:total--> total downloads</strong> and a <!--cx:rating-->5.0★<!--/cx:rating--> Marketplace rating (updated automatically).
 * Master's thesis proposal: <strong>machine learning on Code-XR's repository data</strong> for change prediction, architectural evolution and anomaly detection, with results shown in the XR scene.
 * Working as a <strong>Specialist Technician</strong> in a URJC research project on dependencies in complex collections of software modules.
 * Experience in <strong>Cloud & Systems N2</strong> at <strong>SATEC</strong> (Mar–Sep 2026), supporting monitored systems and infrastructure operations.
@@ -125,23 +125,15 @@
   </a>
 </div>
 
-<sub>The card and the numbers above are refreshed every day by a GitHub Action that reads the VS Code Marketplace and GitHub APIs (<code>.github/workflows/readme-stats.yml</code>).</sub>
+<sub>The card and the numbers above, like the stats, languages and repository cards below, are refreshed every day by a GitHub Action that reads the VS Code Marketplace and GitHub APIs (<code>.github/workflows/readme-stats.yml</code>).</sub>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## GitHub Metrics & Stats
 
 <div align="center">
-  <img
-    height="170"
-    src="https://github-readme-stats-sigma-five.vercel.app/api?username=aMonteSl&show_icons=true&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300"
-    alt="GitHub stats"
-  />
-  <img
-    height="170"
-    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=aMonteSl&layout=compact&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300"
-    alt="Top languages"
-  />
+  <img src="assets/github-stats.svg" width="49%" alt="GitHub stats" />
+  <img src="assets/top-langs.svg" width="49%" alt="Most used languages" />
 </div>
 
 <div align="center">
@@ -156,48 +148,18 @@
 ## Pinned Repositories
 
 <div align="center">
-  <a href="https://github.com/Code-XR-Project/Code-XR">
-    <img
-      src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Code-XR-Project&repo=Code-XR&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300&v=20261208"
-      alt="Code-XR"
-    />
-  </a>
-  <a href="https://github.com/aMonteSl/StepByStep">
-    <img
-      src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=aMonteSl&repo=StepByStep&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300&v=20261208"
-      alt="StepByStep"
-    />
-  </a>
+  <a href="https://github.com/Code-XR-Project/Code-XR"><img src="assets/pin-code-xr.svg" width="49%" alt="Code-XR" /></a>
+  <a href="https://github.com/aMonteSl/StepByStep"><img src="assets/pin-stepbystep.svg" width="49%" alt="StepByStep" /></a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/aMonteSl/GreenHouse">
-    <img
-      src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=aMonteSl&repo=GreenHouse&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300&v=20261208"
-      alt="GreenHouse"
-    />
-  </a>
-  <a href="https://github.com/aMonteSl/Shell">
-    <img
-      src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=aMonteSl&repo=Shell&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300&v=20261208"
-      alt="Shell"
-    />
-  </a>
+  <a href="https://github.com/aMonteSl/GreenHouse"><img src="assets/pin-greenhouse.svg" width="49%" alt="GreenHouse" /></a>
+  <a href="https://github.com/aMonteSl/Shell"><img src="assets/pin-shell.svg" width="49%" alt="Shell" /></a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/aMonteSl/License_plate_detector">
-    <img
-      src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=aMonteSl&repo=License_plate_detector&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300&v=20261208"
-      alt="License Plate Detector"
-    />
-  </a>
-  <a href="https://github.com/aMonteSl/aMonteSl.github.io">
-    <img
-      src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=aMonteSl&repo=aMonteSl.github.io&bg_color=040304&title_color=DCA293&text_color=EFD2BC&icon_color=DCA293&border_color=1a1a1a&cache_seconds=300&v=20261208"
-      alt="Personal Portfolio"
-    />
-  </a>
+  <a href="https://github.com/aMonteSl/License_plate_detector"><img src="assets/pin-license-plate-detector.svg" width="49%" alt="License Plate Detector" /></a>
+  <a href="https://github.com/aMonteSl/aMonteSl.github.io"><img src="assets/pin-amontesl-github-io.svg" width="49%" alt="Personal Portfolio" /></a>
 </div>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
@@ -385,7 +347,7 @@ Systems and cloud give me operational depth; full-stack development gives me pro
 
 | Project                                    | Description                                                                                                                                                                                                                                                                 | Main Technologies                                                                                         | Links                                                                                                                                                                                                                                                                                                                                                                    |
 | ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| <strong>Code-XR</strong>                   | Open-source VS Code extension that turns a codebase into a 3D city you can walk through in the browser (or in VR), updating live as you edit. Four analyses (code city, navigable dependency graph, side-by-side comparison of two Git revisions and <em>Project Evolution</em>, the Git history as a film) and rooms shareable outside your network. v1.2.1 adds its own metrics engine with cognitive complexity, Halstead metrics and maintainability index across 28 languages. <!--cx:total-->1,245<!--/cx:total--> downloads. | TypeScript, Python, VS Code API, WebXR, A-Frame, BabiaXR, React, Vite, Tailwind                           | [Repo](https://github.com/Code-XR-Project/Code-XR) · [Docs](https://code-xr.adrianmonteslinares.com/) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=aMonteSl.code-xr) · [DOI](https://doi.org/10.1109/VISSOFT67405.2025.00034) · [Zenodo](https://doi.org/10.5281/zenodo.15367992) · [Award](https://conf.researchr.org/info/icsme-2025/icsme-2025-awards) |
+| <strong>Code-XR</strong>                   | Open-source VS Code extension that turns a codebase into a 3D city you can walk through in the browser (or in VR), updating live as you edit. Four analyses (code city, navigable dependency graph, side-by-side comparison of two Git revisions and <em>Project Evolution</em>, the Git history as a film) and rooms shareable outside your network. v1.2.1 adds its own metrics engine with cognitive complexity, Halstead metrics and maintainability index across 28 languages. <!--cx:total-->1,244<!--/cx:total--> downloads. | TypeScript, Python, VS Code API, WebXR, A-Frame, BabiaXR, React, Vite, Tailwind                           | [Repo](https://github.com/Code-XR-Project/Code-XR) · [Docs](https://code-xr.adrianmonteslinares.com/) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=aMonteSl.code-xr) · [DOI](https://doi.org/10.1109/VISSOFT67405.2025.00034) · [Zenodo](https://doi.org/10.5281/zenodo.15367992) · [Award](https://conf.researchr.org/info/icsme-2025/icsme-2025-awards) |
 | <strong>OBT — Online Booking Tool</strong> | Internal SaaS platform developed end-to-end during my VBGroup internship to manage travel booking requests for client companies: request intake, agent-managed cost estimates, approval flows, reservations, automated email notifications and role-based access across five user tiers.                                                                      | TypeScript, Node.js, Express.js, Nest.js, React, Azure Cosmos DB, Azure Blob Storage, Vite, Tailwind, JWT | [Portfolio](https://adrianmonteslinares.com/#projects)                                                                                                                                                                                                                                                                                                                   |
 | <strong>GreenHouse</strong>                | Object-oriented C++ greenhouse management system with sensors, cameras, users, roles, hardware abstraction, persistence, UML diagrams and Doxygen documentation. Received an Academic High Distinction.                                                                     | C++, OOP, Doxygen, UMLET, UML, Makefile, File Persistence                                                 | [Repo](https://github.com/aMonteSl/GreenHouse)                                                                                                                                                                                                                                                                                                                           |
 | <strong>StepByStep</strong>                | Android/Kotlin walking-route app that records routes in real time, imports GPX files, persists route data and calculates distance, time, elevation and profile statistics. Received an Academic High Distinction.                                                           | Kotlin, Android, Room, Google Maps, Fused Location Provider, Foreground Service, GPX, MPAndroidChart, MVVM                                    | [Repo](https://github.com/aMonteSl/StepByStep)                                                                                                                                                                                                                                                                                                                           |
