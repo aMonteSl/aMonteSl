@@ -25,6 +25,8 @@ const PINNED = [
 const FALLBACK_DESCRIPTIONS = {
   "aMonteSl.github.io": "Personal portfolio: Next.js, TypeScript and Tailwind CSS, deployed on GitHub Pages.",
 };
+// Generated or markup-only code (Doxygen HTML, LaTeX CVs) would otherwise top the language chart.
+const EXCLUDED_LANGUAGES = new Set(["HTML", "TeX", "CSS", "Makefile"]);
 const ASSETS = new URL("../assets/", import.meta.url);
 const PALETTE = ["#DCA293", "#EFD2BC", "#C8956B", "#8C6A5E", "#A97E62", "#E8B89A", "#6F544A", "#D2B6A1"];
 const FONT = "'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif";
@@ -79,7 +81,7 @@ async function fetchData() {
   let stars = 0;
   for (const repo of user.repositories.nodes) {
     stars += repo.stargazerCount;
-    for (const e of repo.languages.edges) langs[e.node.name] = (langs[e.node.name] ?? 0) + e.size;
+    for (const e of repo.languages.edges) if (!EXCLUDED_LANGUAGES.has(e.node.name)) langs[e.node.name] = (langs[e.node.name] ?? 0) + e.size;
   }
 
   const pins = [];
